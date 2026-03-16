@@ -1,0 +1,22 @@
+{
+  "timestamp": "2026-01-14 14:00:56",
+  "view_mode": "Back",
+  "epochs_stage1": 30,
+  "epochs_stage2": 30,
+  "batch_size": 2,
+  "train_val_test_ratio": [
+    0.8,
+    0.1,
+    0.1
+  ],
+  "stage1": {
+    "task": "Normal vs Abnormal (2-class)",
+    "test_accuracy": 0.5428571428571428,
+    "test_f1": 0.5999999999999999
+  },
+  "stage2": {
+    "task": "Grade Classification (3-class: 1\uae30, 2\uae30, 3~4\uae30)",
+    "test_accuracy": 0.30303030303030304,
+    "test_f1": 0.2969603495919285
+  }
+}

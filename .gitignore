@@ -1,0 +1,37 @@
+# 가상환경
+venv/
+env/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# 대용량 데이터 (영상, 이미지, 모델)
+data/raw/
+data/videos/
+data/frames/
+data/cropped*/
+*.mp4
+*.avi
+*.mov
+*.h5
+*.pth
+*.pt
+*.ckpt
+*.pkl
+*.npy
+*.npz
+
+# Jupyter 체크포인트
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# 로그
+*.log

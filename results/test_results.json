@@ -1,0 +1,11 @@
+{
+  "test_type": "Quick Test",
+  "data_size": 1000,
+  "epochs": 3,
+  "time_minutes": 1.8,
+  "best_f1": 0.5975,
+  "best_acc": 0.58,
+  "best_auc": 0.7955,
+  "estimated_full_time_10ep": 123.8,
+  "estimated_full_time_20ep": 247.5
+}

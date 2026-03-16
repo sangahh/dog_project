@@ -1,0 +1,22 @@
+{
+  "timestamp": "2026-01-13 12:25:07",
+  "experiment": "Stage1(Image+Joint) → Stage2(3-class)",
+  "results_dir": "results_stage1_joint_stage2_3class",
+  "stage1": {
+    "task": "Normal vs Abnormal",
+    "input": [
+      "Image",
+      "Joint(4×L/R)"
+    ],
+    "test_accuracy": 0.5384615384615384,
+    "test_f1": 0.6
+  },
+  "stage2": {
+    "task": "1기 / 2기 / 3~4기 (3-class)",
+    "input": [
+      "Image"
+    ],
+    "test_accuracy": 0.4358974358974359,
+    "test_f1": 0.4055555555555556
+  }
+}

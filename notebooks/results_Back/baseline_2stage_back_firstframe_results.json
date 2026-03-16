@@ -1,0 +1,20 @@
+{
+  "setting": {
+    "view": "Back",
+    "input": "back_first_frame_only",
+    "split": "dog_id_level_8_1_1",
+    "batch_size": 2,
+    "epochs_stage1": 30,
+    "epochs_stage2": 30
+  },
+  "stage1": {
+    "accuracy": 0.5571428571428572,
+    "f1": 0.5753424657534247,
+    "auc": 0.5804081632653062
+  },
+  "stage2": {
+    "accuracy": 0.2,
+    "f1": 0.15079365079365076,
+    "auc": 0.5602523881347411
+  }
+}
